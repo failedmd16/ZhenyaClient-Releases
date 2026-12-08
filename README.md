@@ -12,7 +12,7 @@ Download the latest installers from the official website or the **[Releases](htt
 
 ### Links
 
-- Official website: https://downloads-eu.zhenyape.ru
+- Official website: https://zhenyape.ru
 - Game server: `zhenyape.ru`
 - Telegram channel: https://t.me/zhenyapebwh
 
